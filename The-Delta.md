@@ -1,5 +1,7 @@
-Change1
-Change2
-Change3
-
-Change4
+# Documentation
+# Bug fixes
+## Dynamic date
+## Graph 
+# Chatbot
+# BMI analysis
+# Code refactoring & test suite
