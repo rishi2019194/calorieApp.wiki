@@ -20,5 +20,5 @@ BurnOut is not just a fitness app; it's your companion on the journey to a healt
 - **User-Friendly:** Accessible to everyone with a simple and intuitive interface.
  
 ## System architecture
-![System architecture](https://github.com/adipai/PopcornPicks/blob/master/asset/system_architecture.svg)
+![System architecture](https://github.com/rishi2019194/calorieApp/static/img/system_architecture.svg)
 
