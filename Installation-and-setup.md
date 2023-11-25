@@ -6,11 +6,11 @@ Step 1:
  Step 2: 
   Git Clone the Repository 
   
-    git clone https://github.com/deekay2310/calorieApp_server.git
+    git clone https://github.com/rishi2019194/calorieApp_server.git
     
   (OR) Download the .zip file on your local machine
   
-    https://github.com/deekay2310/calorieApp_server.git
+    https://github.com/rishi2019194/calorieApp_server.git
   
  Step 3:
    Install the required packages by running the following command in the terminal 
@@ -24,7 +24,7 @@ Step 1:
     $ python insert_food_data.py
 
  Step 5:
-    Add your passwords in credentials.py
+    Add your email application password and the API key of OpenAI in credentials.py
     Add credentials.py to .gitignore file
 
  Step 5:
