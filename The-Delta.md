@@ -13,6 +13,7 @@ Initial version didn't allow users to add dates manually on the 'Enter calories'
 ## Email
 
 # Chatbot
+The initial chatbot was hardcoded, i.e, it gave answers from a limited pre-defined knowledge base and didn't have answers to questions beyond this. We replace this with a full-fledged intelligent chatbot powered by OpenAI which impersonates as a Fitness coach, nutritionist and customer support for solving the users immediate problems. Moreover, our chatbot supports 95 languages from around the world.
 
 # BMI analysis and Insights
 
