@@ -7,7 +7,7 @@ BurnOut is not just a fitness app; it's your companion on the journey to a healt
 ## Introduction
 
 <img src="https://media.giphy.com/media/IAocXiLUK4Y8t28IKC/giphy.gif"
-  width="20%"
+  width="30%"
   align="right"
 />
 
