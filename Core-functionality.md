@@ -36,6 +36,11 @@ This page allows user to check their BMI by entering age, height, weight, and ge
 <img src=https://github.com/utsavll0/calorieApp_server/blob/main/static/img/friends_tab.png>
 - This page contains the list of "My Friends" and "Add friends". Add friends contains all the users who have registered to our application. By selecting the users, they will showup in "My friends" section. The main purpose of this is to share the calories data via email.
 
+## Email Notifier
+  
+![image](https://github.com/rishi2019194/calorieApp/assets/59045952/5ddbf089-2298-40c0-9ba1-246d0b811663)
+This is a sample email notifier containing the calorie intake, calories burned, and net calories summarized over the last seven days.
+
 ## Enter burnout
 <img src=https://github.com/utsavll0/calorieApp_server/blob/main/static/img/workout.png>
 - This is the page where a user can enter the calories burnt. The value will be updated to the database.
