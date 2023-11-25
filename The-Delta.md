@@ -20,3 +20,4 @@ The initial chatbot was hardcoded, i.e, it gave answers from a limited pre-defin
 # Enrolment page
 
 # Code refactoring & test suite
+The test suite in the previous version had all tests commented and faulty code coverage badge. We performed a complete overhaul of this test suite to have a genuine 98% coverage (pass and fail) on the modularised parts on the code and delta added by us. We also fixed the code coverage badge to reflect the correct the numbers.
