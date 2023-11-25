@@ -4,21 +4,31 @@ Simplified the cumbersome installation process and database seeding process to h
 
 # Bug fixes
 ## Dynamic date
-Initial version didn't allow users to add dates manually on the 'Enter calories' and 'Burnout' pages, the web application automatically took system date. During our testing, we found this to be the root cause for faulty graphs generated. We fixed this to take the date from the user manually, which now fixes bugs and opens avenue for 'updating' the database during the user session.
+The initial version didn't allow users to add dates manually on the 'Enter calories' and 'Burnout' pages, the web application automatically took system dates. During our testing, we found this to be the root cause for faulty graphs generated. We fixed this to take the date from the user manually, which now fixes bugs and opens the avenue for 'updating' the database during the user session.
 
 ## Graph 
 
 ## Email
+The email notifier was not working earlier. 
+![image](https://github.com/rishi2019194/calorieApp/assets/59045952/b2f08cb0-bf0b-42ce-81d5-46ea358f741b)
+
+Moreover, the format is also not very appealing. 
+  
+![WhatsApp Image 2023-11-25 at 16 25 35_dd78b9e2](https://github.com/rishi2019194/calorieApp/assets/59045952/40e79e79-fa01-47f4-a85f-879684d0e8bb)
+
+We got the email notifier working, formatted, and beautified the email contents. Now, the email displays the summary of the last week giving the calorie intake, calories burned, and net calories.
+![image](https://github.com/rishi2019194/calorieApp/assets/59045952/7a684b54-d9e0-4a1d-a10b-f073f21f54d9)
+
 
 # Chatbot
-The initial chatbot was hardcoded, i.e, it gave answers from a limited pre-defined knowledge base and didn't have answers to questions beyond this. We replace this with a full-fledged intelligent chatbot powered by OpenAI which impersonates as a Fitness coach, nutritionist and customer support for solving the users immediate problems. Moreover, our chatbot supports 95 languages from around the world.
+The initial chatbot was hardcoded, i.e., it gave answers from a limited pre-defined knowledge base and didn't have answers to questions beyond this. We replace this with a full-fledged intelligent chatbot powered by OpenAI which impersonates a Fitness coach, nutritionist, and customer support to solve the users' immediate problems. Moreover, our chatbot supports 95 languages from around the world.
 
-# BMI analysis and Insights
+# BMI Analysis and Insights
 
 # Enrolment page
 
 # Code refactoring & test suite
-The test suite in the previous version had all tests commented and faulty code coverage badge. We performed a complete overhaul of this test suite to have a genuine 98% coverage (pass and fail) on the modularised parts on the code and delta added by us. We also fixed the code coverage badge to reflect the correct the numbers.
+The test suite in the previous version had all tests commented out and a faulty code coverage badge. We performed a complete overhaul of this test suite to have a genuine 98% coverage (pass and fail) on the modularised parts on the code and delta added by us. We also fixed the code coverage badge to reflect the correct numbers.
 
 # Documentation
-Migrated documentation from readme file to Wiki with more enhanced depth and easier to understand flow.
+Migrated documentation from readme file to Wiki with more enhanced depth and easier-to-understand flow.
