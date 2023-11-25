@@ -25,6 +25,11 @@ This is the page where the user can enter the calories taken. The dropdown conta
 <img src=https://github.com/utsavll0/calorieApp_server/blob/main/static/img/Your_plan_final.jpeg>
 This is the page where the user can see their history in the form of a bar graph. This graph contains the data from last 7 days. The user can see their progress and can keep a track of how much calories the user needs to burn or intake to achieve their goal within the target date. The x-axis contains the date from last 7 days to the current date and y-axis contains the calories.
 
+## Check Your BMI
+![image](https://github.com/rishi2019194/calorieApp/assets/59045952/3720087a-08e4-4633-9d93-ad88a3c3f86c)
+This page allows user to check their BMI by entering age, height, weight, and gender. They can also see where they fall with respect to the average of the country they are residing in.
+![image](https://github.com/rishi2019194/calorieApp/assets/59045952/90caea2a-58d3-4c54-8237-414a47cb8058)
+
 
 ## Adding Friends
 
