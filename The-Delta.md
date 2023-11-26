@@ -32,7 +32,8 @@ We added a new page to allow users to check their BMI from their age, height, we
 ![image](https://github.com/rishi2019194/calorieApp/assets/59045952/2a3d1555-a2d2-4808-bee0-fa22235d02ab)
 
 
-# Enrolment page
+# Enrollment page
+In the previous iteration of the code, whenever a user enrolled in a workout plan like yoga, swimming, dancing etc, then it didn't reflect and display the plans the user is enrolled in. Thus, to support that we have added an enroll plans page which displays all the different programs user is enrolled in till date. Furthermore, as another fitness tracking feature, we have also added a progress bar in this page - depicting the %age of number of calories user has been able to burn so far.
 
 # Code refactoring & test suite
 The test suite in the previous version had all tests commented out and a faulty code coverage badge. We performed a complete overhaul of this test suite to have a genuine 98% coverage (pass and fail) on the modularised parts on the code and delta added by us. We also fixed the code coverage badge to reflect the correct numbers.
