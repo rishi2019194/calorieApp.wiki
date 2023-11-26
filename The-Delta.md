@@ -1,16 +1,15 @@
 
 # Installation and setup
-Simplified the cumbersome installation process and database seeding process to have one-shot static data loading.
+Simplified the cumbersome installation process and database seeding process to have one-shot static data loading. For instance, in the previous iteration it wasn't mentioned which files to run to insert the data on the MongoDB(insert_food_data.py) and how to get the graph functionality running(running the bootstrap file - which is now redundant as we have added dynamic data feature). Therefore, we properly documented the installation process in our Readme and Wiki.
 
-# Bug fixes
-## Dynamic date
+# Dynamic date
 The initial version didn't allow users to add dates manually on the 'Enter calories' and 'Burnout' pages, the web application automatically took system dates. During our testing, we found this to be the root cause for faulty graphs generated. We fixed this to take the date from the user manually, which now fixes bugs and opens the avenue for 'updating' the database during the user session.
 
-## Graph 
+# Graph Functionality - Calorie Tracker
 The initial version of the Graph-functionality was randomly picking data from the MongoDB to display the calories data for the logged in user. Therefore, we fixed this bug by accessing the calorie consumed and intake data of the currently logged in user. Furthermore, there was no legend signifying what red bar meant(calories consumed) and green bar meant(calories burnt), so we added the same.
 
 
-## Email
+# Email Feature
 The email notifier was not working earlier. 
 ![image](https://github.com/rishi2019194/calorieApp/assets/59045952/b2f08cb0-bf0b-42ce-81d5-46ea358f741b)
 
