@@ -7,6 +7,8 @@ Simplified the cumbersome installation process and database seeding process to h
 The initial version didn't allow users to add dates manually on the 'Enter calories' and 'Burnout' pages, the web application automatically took system dates. During our testing, we found this to be the root cause for faulty graphs generated. We fixed this to take the date from the user manually, which now fixes bugs and opens the avenue for 'updating' the database during the user session.
 
 ## Graph 
+The initial version of the Graph-functionality was randomly picking data from the MongoDB to display the calories data for the logged in user. Therefore, we fixed this bug by accessing the calorie consumed and intake data of the currently logged in user. Furthermore, there was no legend signifying what red bar meant(calories consumed) and green bar meant(calories burnt), so we added the same.
+
 
 ## Email
 The email notifier was not working earlier. 
