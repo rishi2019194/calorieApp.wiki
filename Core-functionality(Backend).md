@@ -48,3 +48,8 @@ This page allows user to check their BMI by entering age, height, weight, and ge
 ## Check your Enrolled Plans
 <img src=https://github.com/rishi2019194/calorieApp/blob/main/static/img/enroll_plans_page.png>
 - This is the page where you can see the plans that you are currently enrolled in and your current progress.
+
+## FitnessBot
+<img src=https://github.com/rishi2019194/calorieApp/blob/main/static/img/FitnessBot.png>
+- This is the page where you can seek fitness advice from our FitnessBot which makes use of ChatGPT OpenAI API call to provide you with the best possible advice!
+
