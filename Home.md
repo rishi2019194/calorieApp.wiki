@@ -1,5 +1,5 @@
 
-# **BurnOut🏋️‍♂️** - **Your guide to a healthier lifestyle**
+# **BurnOut🏋️‍♂️: Your Daily Fitness Companion - Track, Connect, Elevate!**
 
 ## Motivation 
 BurnOut is not just a fitness app; it's your companion on the journey to a healthier and more active lifestyle. With personalized workout plans, nutritional guidance, and progress tracking, BurnOut is here to transform the way you approach fitness.
