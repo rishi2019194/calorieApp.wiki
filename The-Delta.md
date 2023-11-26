@@ -1,4 +1,4 @@
-
+**We have made significant number of enhancements over the previous version of the Burnout application and the same are listed below!!**
 # Installation and setup
 Simplified the cumbersome installation process and database seeding process to have one-shot static data loading. For instance, in the previous iteration it wasn't mentioned which files to run to insert the data on the MongoDB(insert_food_data.py) and how to get the graph functionality running(running the bootstrap file - which is now redundant as we have added dynamic data feature). Therefore, we properly documented the installation process in our Readme and Wiki.
 
