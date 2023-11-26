@@ -22,7 +22,7 @@ This is the page where the user can enter the calories taken. The dropdown conta
 
 ## Check Your Plan
 
-<img src=https://github.com/rishi2019194/calorieApp/blob/main/static/img/Your_plan_final.jpeg>
+<img src=https://github.com/rishi2019194/calorieApp/blob/main/static/img/Your_plan_final.png>
 This is the page where the user can see their history in the form of a bar graph. This graph contains the data from last 7 days. The user can see their progress and can keep a track of how much calories the user needs to burn or intake to achieve their goal within the target date. The x-axis contains the date from last 7 days to the current date and y-axis contains the calories.
 
 ## Check Your BMI
@@ -46,5 +46,5 @@ This page allows user to check their BMI by entering age, height, weight, and ge
 - This is the page where a user can enter the calories burnt. The value will be updated to the database.
 
 ## Check your Enrolled Plans
-<>
-- This is the page where you can see the plans that you are currently enrolled in!
+<img src=https://github.com/rishi2019194/calorieApp/blob/main/static/img/enroll_plans_page.png>
+- This is the page where you can see the plans that you are currently enrolled in and your current progress.
