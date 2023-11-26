@@ -4,9 +4,16 @@ Simplified the cumbersome installation process and database seeding process to h
 
 # Dynamic date
 The initial version didn't allow users to add dates manually on the 'Enter calories' and 'Burnout' pages, the web application automatically took system dates. During our testing, we found this to be the root cause for faulty graphs generated. We fixed this to take the date from the user manually, which now fixes bugs and opens the avenue for 'updating' the database during the user session.
+<div style="display: flex; flex-direction: row;">
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/burnout_dynamic_date.png" alt="Burnout Image" width="450"/>
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/calorie_dynamic_date.png" alt="Calorie Image" width="450"/>
+</div>
 
 # Graph Functionality - Calorie Tracker
 The initial version of the Graph-functionality was randomly picking data from the MongoDB to display the calories data for the logged in user. Therefore, we fixed this bug by accessing the calorie consumed and intake data of the currently logged in user. Furthermore, there was no legend signifying what red bar meant(calories consumed) and green bar meant(calories burnt), so we added the same.
+<div style="text-align: center;">
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/Your_plan_final.png" alt="Your Plan Image" width="800" height="300">
+</div>
 
 
 # Email Feature
@@ -24,6 +31,19 @@ We got the email notifier working, formatted, and beautified the email contents.
 # Chatbot
 The initial chatbot was hardcoded, i.e., it gave answers from a limited pre-defined knowledge base and didn't have answers to questions beyond this. We replace this with a full-fledged intelligent chatbot powered by OpenAI which impersonates a Fitness coach, nutritionist, and customer support to solve the users' immediate problems. Moreover, our chatbot supports 95 languages from around the world.
 
+**Older version of the chatbot**
+<div style="display: flex; flex-direction: row;">
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/burnbot_prev1.png" alt="Old chatbot" width="450" height="300"/>
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/burnbot_prev2.png" alt="Old chatbot" width="450" height="300"/>
+</div>
+
+**New version of the FitnessBot**
+<div style="text-align: center;">
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/FitnessBot.png" alt="FitnessBot" width="800" height="400">
+</div>
+
+
+
 # BMI Analysis and Insights
 We added a new page to allow users to check their BMI from their age, height, weight, and gender. After calculating BMI, you can also compare it with a selected country's average BMI for both sexes as well as the selected gender. To make this happen, we added a new dataset (Source: https://www.kaggle.com/datasets/arttua/who-obesity-by-country-2016/) that contains the country-wise average BMI for both sexes, male and female.
 
@@ -33,9 +53,16 @@ We added a new page to allow users to check their BMI from their age, height, we
 
 # Enrollment page
 In the previous iteration of the code, whenever a user enrolled in a workout plan like yoga, swimming, dancing etc, then it didn't reflect and display the plans the user is enrolled in. Thus, to support that we have added an enroll plans page which displays all the different programs user is enrolled in till date. Furthermore, as another fitness tracking feature, we have also added a progress bar in this page - depicting the %age of number of calories user has been able to burn so far.
+<div style="text-align: center;">
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/enroll_plans_page.png" alt="Enrolled Plans Page" width="800" height="400">
+</div>
 
 # Code refactoring & test suite
 The test suite in the previous version had all tests commented out and a faulty code coverage badge. We performed a complete overhaul of this test suite to have a genuine 98% coverage (pass and fail) on the modularised parts on the code and delta added by us. We also fixed the code coverage badge to reflect the correct numbers.
+<div style="text-align: center;">
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/workflows.png" alt="Workflows" width="800" height="400">
+</div>
 
 # Documentation
 Migrated documentation from readme file to Wiki with more enhanced depth and easier-to-understand flow.
+Refer to the [Wiki](https://github.com/rishi2019194/calorieApp/wiki) and the [README](https://github.com/rishi2019194/calorieApp/blob/main/README.md) of the repository.
