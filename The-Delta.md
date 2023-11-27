@@ -1,6 +1,6 @@
 **We have made a significant number of enhancements over the previous version of the Burnout application and the same are listed below!!**
 # Installation and setup
-Simplified the cumbersome installation process and database seeding process to have one-shot static data loading. For instance, in the previous iteration, it wasn't mentioned which files to run to insert the data on the MongoDB (insert_food_data.py which is now insert_food_bmi_date.py) and how to get the graph functionality running (running the bootstrap file - which is now redundant as we have added dynamic date feature). Therefore, we properly documented the installation process in our README and Wiki.
+Simplified the cumbersome installation process and database seeding process to have one-shot static data loading. For instance, in the previous iteration, it wasn't mentioned which files to run to insert the data on the MongoDB (`insert_food_data.py` which is now `insert_food_bmi_date.py`) and how to get the graph functionality running (running the bootstrap file - which is now redundant as we have added dynamic date feature). Therefore, we properly documented the installation process in our README and Wiki.
 
 # Dynamic date
 The initial version didn't allow users to add dates manually on the 'Enter calories' and 'Burnout' pages, the web application automatically took system dates. During our testing, we found this to be the root cause for faulty graphs generated. We fixed this to take the date from the user manually, which now fixes bugs and opens the avenue for 'updating' the database during the user session.
@@ -10,7 +10,7 @@ The initial version didn't allow users to add dates manually on the 'Enter calor
 </div>
 
 # Graph Functionality - Calorie Tracker
-The initial version of the graph functionality was randomly picking data from MongoDB to display the calorie data for the logged-in user. Therefore, we fixed this bug by accessing the calorie consumed and intake data of the currently logged-in user. Furthermore, there was no legend signifying what the red bar meant(calories consumed) and green bar meant(calories burnt), so we added the same.
+The initial version of the graph functionality was randomly picking data from MongoDB to display the calorie data for the logged-in user. Therefore, we fixed this bug by accessing the calorie consumed and intake data of the currently logged-in user. Furthermore, there was no legend signifying what the red bar meant (calories consumed) and the green bar meant (calories burnt), so we added the same.
 <div style="text-align: center;">
     <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/Your_plan_final.png" alt="Your Plan Image" width="800" height="300">
 </div>
@@ -33,8 +33,8 @@ The initial chatbot was hardcoded, i.e., it gave answers from a limited pre-defi
 
 **Older version of the chatbot**
 <div style="display: flex; flex-direction: row;">
-    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/burnbot_prev1.png" alt="Old chatbot" width="450" height="300"/>
-    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/burnbot_prev2.png" alt="Old chatbot" width="450" height="300"/>
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/burnbot_prev1.png" alt="Old chatbot" width="350" height="300"/>
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/burnbot_prev2.png" alt="Old chatbot" width="350" height="300"/>
 </div>
 
 **New version of the FitnessBot**
