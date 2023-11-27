@@ -48,3 +48,4 @@ Testing doesn't have to be dull! We've infused our testing process with a bit of
 Remember, a project without testing is like a workout without sweating—ineffective! So, embrace the testing fun with `tests.js`.
 
 Feel free to explore, contribute, and keep burning those calories with our awesome frontend! 💪🔥
+
