@@ -7,7 +7,10 @@ Welcome to the frontend documentation for the Calorie Burner project! 🏋️‍
 The project structure is as follows:
 
 ```plaintext
-Calorie_Burner_Project/
+calorieApp/
+|
+.
+.
 |-- Static/
 |   |-- Images/
 |   |-- Scripts/
@@ -15,6 +18,9 @@ Calorie_Burner_Project/
 |       |-- tests.js
 |   |-- styles.css
 |-- Templates/
+.
+.
+|
 ```
 
 - **Static:** This folder contains subdirectories for images and scripts, as well as a global stylesheet.
