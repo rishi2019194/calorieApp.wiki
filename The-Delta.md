@@ -65,7 +65,7 @@ The test suite in the previous version had all tests commented out and a faulty 
 In the frontend, we've implemented tests using assertions, given that the front-end code is in pure JavaScript. These tests are not designed to run within workflows. Instead, they serve to verify the functionality of the user interface (UI). To inspect the results of these tests, one can navigate to the browser console where logs pertaining to any failures will be displayed. This approach allows us to maintain the integrity of the UI while providing a mechanism for troubleshooting potential issues.
 
 <div style="text-align: center;">
-    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/fe-test.png" alt="Workflows" width="800" height="400">
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/fe-test.png" alt="Workflows" width="1200" height="300">
 </div>
 <div style="text-align: center;">
     <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/workflows.png" alt="Workflows" width="800" height="400">
