@@ -51,5 +51,8 @@ This page allows user to check their BMI by entering age, height, weight, and ge
 
 ## FitnessBot
 <img src=https://github.com/rishi2019194/calorieApp/blob/main/static/img/FitnessBot.png>
+<div style="text-align: center;">
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/FitnessBotResponse.png" alt="FitnessBot">
+</div>
 - This is the page where you can seek fitness advice from our FitnessBot which makes use of ChatGPT OpenAI API call to provide you with the best possible advice!
 
