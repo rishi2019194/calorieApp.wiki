@@ -42,7 +42,9 @@ The initial chatbot was hardcoded, i.e., it gave answers from a limited pre-defi
     <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/FitnessBot.png" alt="FitnessBot" width="800" height="400">
 </div>
 
-
+<div style="text-align: center;">
+    <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/FitnessBotResponse.png" alt="FitnessBot" width="800" height="400">
+</div>
 
 # BMI Analysis and Insights
 We added a new page to allow users to check their BMI from their age, height, weight, and gender. After calculating BMI, you can also compare it with a selected country's average BMI for both sexes as well as the selected gender. To make this happen, we added a new dataset (Source: https://www.kaggle.com/datasets/arttua/who-obesity-by-country-2016/) that contains the country-wise average BMI for both sexes, male and female.
