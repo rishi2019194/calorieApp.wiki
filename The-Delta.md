@@ -1,6 +1,6 @@
-**We have made significant number of enhancements over the previous version of the Burnout application and the same are listed below!!**
+**We have made a significant number of enhancements over the previous version of the Burnout application and the same are listed below!!**
 # Installation and setup
-Simplified the cumbersome installation process and database seeding process to have one-shot static data loading. For instance, in the previous iteration it wasn't mentioned which files to run to insert the data on the MongoDB(insert_food_data.py) and how to get the graph functionality running(running the bootstrap file - which is now redundant as we have added dynamic data feature). Therefore, we properly documented the installation process in our Readme and Wiki.
+Simplified the cumbersome installation process and database seeding process to have one-shot static data loading. For instance, in the previous iteration, it wasn't mentioned which files to run to insert the data on the MongoDB (insert_food_data.py which is now insert_food_bmi_date.py) and how to get the graph functionality running (running the bootstrap file - which is now redundant as we have added dynamic date feature). Therefore, we properly documented the installation process in our README and Wiki.
 
 # Dynamic date
 The initial version didn't allow users to add dates manually on the 'Enter calories' and 'Burnout' pages, the web application automatically took system dates. During our testing, we found this to be the root cause for faulty graphs generated. We fixed this to take the date from the user manually, which now fixes bugs and opens the avenue for 'updating' the database during the user session.
@@ -10,7 +10,7 @@ The initial version didn't allow users to add dates manually on the 'Enter calor
 </div>
 
 # Graph Functionality - Calorie Tracker
-The initial version of the Graph-functionality was randomly picking data from the MongoDB to display the calories data for the logged in user. Therefore, we fixed this bug by accessing the calorie consumed and intake data of the currently logged in user. Furthermore, there was no legend signifying what red bar meant(calories consumed) and green bar meant(calories burnt), so we added the same.
+The initial version of the graph functionality was randomly picking data from MongoDB to display the calorie data for the logged-in user. Therefore, we fixed this bug by accessing the calorie consumed and intake data of the currently logged-in user. Furthermore, there was no legend signifying what the red bar meant(calories consumed) and green bar meant(calories burnt), so we added the same.
 <div style="text-align: center;">
     <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/Your_plan_final.png" alt="Your Plan Image" width="800" height="300">
 </div>
@@ -52,7 +52,7 @@ We added a new page to allow users to check their BMI from their age, height, we
 
 
 # Enrollment page
-In the previous iteration of the code, whenever a user enrolled in a workout plan like yoga, swimming, dancing etc, then it didn't reflect and display the plans the user is enrolled in. Thus, to support that we have added an enroll plans page which displays all the different programs user is enrolled in till date. Furthermore, as another fitness tracking feature, we have also added a progress bar in this page - depicting the %age of number of calories user has been able to burn so far.
+In the previous iteration of the code, whenever a user enrolled in a workout plan like yoga, swimming, dancing, etc, then it didn't reflect and display the plans the user was enrolled in. Thus, to support that we have added an enroll plans page which displays all the different programs the user is enrolled in to date. Furthermore, as another fitness tracking feature, we have also added a progress bar on this page - depicting the %age of the number of calories the user has been able to burn so far.
 <div style="text-align: center;">
     <img src="https://github.com/rishi2019194/calorieApp/blob/main/static/img/enroll_plans_page.png" alt="Enrolled Plans Page" width="800" height="400">
 </div>
