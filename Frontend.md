@@ -1,5 +1,3 @@
-# Frontend
-
 ## Calorie Burner Frontend Documentation
 
 Welcome to the frontend documentation for the Calorie Burner project! 🏋️‍♂️🔥 In this guide, we'll dive into the structure of the project, detailing the usage of HTML, CSS, and JavaScript to create a sleek and functional user interface.
